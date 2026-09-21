@@ -1,0 +1,10 @@
+bin/
+obj/
+packages/
+*.user
+.vs/
+TestResults/
+*.mdf
+*.ldf
+.DS_Store
+.env
